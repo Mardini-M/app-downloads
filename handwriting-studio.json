@@ -1,0 +1,13 @@
+{
+  "version": "0.3.0",
+  "notes": {
+    "en": "New app for Windows, with an assistant that runs on your own computer.",
+    "de": "Neue App für Windows, mit einem Assistenten, der auf deinem eigenen Computer läuft.",
+    "ar": "تطبيق جديد لويندوز، مع مساعد يعمل على حاسوبك نفسه."
+  },
+  "windows": {
+    "url": "https://github.com/Mardini-M/app-downloads/releases/download/handwriting-studio-0.3.0/AI-Handwriting-Studio-Setup-0.3.0.exe",
+    "size": 174251143,
+    "sha256": "66449c9d5f00e191e9b2e63cc0267e17132c23632daf4b5269f094a0fcee1c24"
+  }
+}
