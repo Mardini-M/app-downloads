@@ -1,0 +1,13 @@
+{
+  "version": "3.3.5",
+  "notes": {
+    "ar": "البحث عن التحديث يعمل الآن، وتستطيع الإبلاغ عن مشكلة مع صورة.",
+    "de": "Die Update-Suche ist eingeschaltet, und Probleme lassen sich mit Bild melden.",
+    "en": ""
+  },
+  "android": {
+    "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/kinderecke/Kinderecke-3.3.5.apk",
+    "size": 18384082,
+    "sha256": "f067260a7fd879571570bf5d2ed9c9de4dd940f8389796d7891fac362964e112"
+  }
+}
