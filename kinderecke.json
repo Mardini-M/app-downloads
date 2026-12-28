@@ -9,5 +9,15 @@
     "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/kinderecke/Kinderecke-3.3.5.apk",
     "size": 18384082,
     "sha256": "f067260a7fd879571570bf5d2ed9c9de4dd940f8389796d7891fac362964e112"
+  },
+  "windows": {
+    "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/kinderecke/Kinderecke-Windows-3.3.5.zip",
+    "size": 2791550,
+    "sha256": "0bebe4351677d5609c99c697ad8e0ba7c76214ddbd914a38f7cdfd5599cb548b"
+  },
+  "linux": {
+    "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/kinderecke/kinderportal-3.3.5.tar.gz",
+    "size": 2729397,
+    "sha256": "602a1a254ab3eb1eb804d5b4e763f4cdf130d143263af52301f31d2178739a3b"
   }
 }
