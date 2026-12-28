@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "notes": {
+    "ar": "البحث عن التحديثات تلقائياً، وزر للإبلاغ عن خطأ مع صورة شاشة.",
+    "de": "",
+    "en": ""
+  },
+  "windows": {
+    "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/murattib-sawt/MurattibSawt-Setup-0.2.0.exe",
+    "size": 36148308,
+    "sha256": "ababcdf81ccfe611941e9c7b0cca7ea6c16108a6e331294d75aeb7d8da078935"
+  }
+}
