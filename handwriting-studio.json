@@ -1,13 +1,14 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "notes": {
-    "en": "New app for Windows, with an assistant that runs on your own computer.",
-    "de": "Neue App für Windows, mit einem Assistenten, der auf deinem eigenen Computer läuft.",
-    "ar": "تطبيق جديد لويندوز، مع مساعد يعمل على حاسوبك نفسه."
+    "en": "The app now speaks French, and your own handwriting writes French accents with your own letters.",
+    "de": "Die App gibt es jetzt auch auf Französisch, und deine eigene Handschrift schreibt französische Akzente mit deinen Buchstaben.",
+    "ar": "صار التطبيق متوفرًا بالفرنسية أيضًا، وخطك الشخصي يكتب الحركات الفرنسية بحروفك أنت.",
+    "fr": "L’application existe maintenant en français, et ta propre écriture trace les accents français avec tes lettres."
   },
   "windows": {
-    "url": "https://github.com/Mardini-M/app-downloads/releases/download/handwriting-studio-0.3.0/AI-Handwriting-Studio-Setup-0.3.0.exe",
-    "size": 174251143,
-    "sha256": "66449c9d5f00e191e9b2e63cc0267e17132c23632daf4b5269f094a0fcee1c24"
+    "url": "https://github.com/Mardini-M/app-downloads/releases/download/handwriting-studio-0.4.0/AI-Handwriting-Studio-Setup-0.4.0.exe",
+    "size": 174419260,
+    "sha256": "64276f226a1114afab152fd5d88b8d5abb267b23d63b9dca088c2e3ae02bc996"
   }
 }
