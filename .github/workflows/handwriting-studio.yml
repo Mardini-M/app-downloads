@@ -1,0 +1,48 @@
+# Puts the finished, tested files of Handwriting Studio from the branch "handwriting-studio" on the Releases page
+# and then tells the installed apps about them. Runs only when someone presses "Run workflow".
+name: Handwriting Studio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: handwriting-studio
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: handwriting-studio
+          path: files
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          path: main
+      - name: Join the parts and check them
+        working-directory: files
+        run: |
+          while read -r _ name; do cat "$name".part-* > "$name"; done < SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - name: Publish
+        working-directory: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat VERSION)
+          mapfile -t names < <(awk '{print $2}' SHA256SUMS)
+          gh release create "handwriting-studio-$version" "${names[@]}" --repo "$GITHUB_REPOSITORY" --target main --title "AI Handwriting Studio $version" --notes-file NOTES.md
+      - name: Tell the installed apps
+        run: |
+          cp files/handwriting-studio.json main/handwriting-studio.json
+          cd main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add handwriting-studio.json
+          git commit -m "Handwriting Studio $(cat ../files/VERSION): version file"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
