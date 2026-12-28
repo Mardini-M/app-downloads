@@ -1,0 +1,13 @@
+{
+  "version": "3.0.1",
+  "notes": {
+    "ar": "كل واحد يلعب من جواله، وشاشة للتلفزيون، وقضية أولى سهلة من عشر دقائق، وشاشات أبسط.",
+    "de": "Alle spielen am eigenen Handy, dazu eine Ansicht für den Fernseher, ein leichter erster Fall und einfachere Bildschirme.",
+    "en": "Everyone plays on their own phone, a TV view, an easy first case and simpler screens."
+  },
+  "android": {
+    "url": "https://raw.githubusercontent.com/Mardini-M/app-downloads/qatil-baynana/Qatil-Baynana-3.0.1.apk",
+    "size": 1700350,
+    "sha256": "db0ee6090e4bcd7191f4ec0036de78d3c85eeb68a590eb07599642859b7f4f38"
+  }
+}
