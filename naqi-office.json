@@ -1,0 +1,18 @@
+{
+  "version": "1.2.0",
+  "notes": {
+    "ar": "البرنامج يبحث بنفسه عن التحديثات، وعلى أندرويد زر للإبلاغ عن خطأ مع صورة شاشة.",
+    "de": "Das Programm sucht selbst nach Updates. Auf Android gibt es einen Knopf, um Fehler mit Screenshot zu melden.",
+    "en": "The app looks for updates by itself. On Android there is a button to report a problem with a screenshot."
+  },
+  "android": {
+    "url": "https://github.com/Mardini-M/app-downloads/releases/download/naqi-office-1.2.0/Naqi-Office-1.2.0.apk",
+    "size": 156308790,
+    "sha256": "25e2657c4934b4cae425b6ed563df6c3d7dbae089f1d5f90dfdb1ef232d159ec"
+  },
+  "windows": {
+    "url": "https://github.com/Mardini-M/app-downloads/releases/download/naqi-office-1.2.0/Naqi-Office-1.2.0-Windows.exe",
+    "size": 217639816,
+    "sha256": "f8389fb29157a698af89d6e358e7cfa49e2b1292a1b400944927bd96463094c5"
+  }
+}
